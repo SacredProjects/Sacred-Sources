@@ -1,0 +1,11 @@
+{
+  "name": "sacred-source",
+  "private": true,
+  "workspaces": ["packages/core", "apps/web"],
+  "scripts": {
+    "dev": "npm run dev -w @sacred/web",
+    "build": "npm run build -w @sacred/web",
+    "test": "npm test -w @sacred/core",
+    "typecheck": "npm run typecheck -w @sacred/core && npm run typecheck -w @sacred/web"
+  }
+}

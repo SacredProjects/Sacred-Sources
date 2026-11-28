@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Sacred Source Field",
+    "slug": "sacred-source-field",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": { "package": "org.sacredsource.field", "permissions": ["CAMERA", "ACCESS_FINE_LOCATION"] },
+    "ios": { "bundleIdentifier": "org.sacredsource.field" },
+    "plugins": [
+      "expo-sqlite",
+      "expo-localization",
+      ["expo-image-picker", { "cameraPermission": "Photos of each test are the evidence for the result." }],
+      ["expo-location", { "locationWhenInUsePermission": "GPS records where each sample was taken." }]
+    ]
+  }
+}
